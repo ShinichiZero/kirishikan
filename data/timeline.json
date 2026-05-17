@@ -1,0 +1,32 @@
+[
+    {
+        "year": "1549",
+        "title": "Arrival of Francis Xavier",
+        "description": "Jesuit missionary Francis Xavier lands in Kagoshima, officially introducing Christianity to the Japanese archipelago."
+    },
+    {
+        "year": "1587",
+        "title": "Toyotomi Hideyoshi's Edict",
+        "description": "Hideyoshi issues the Bateren tsuihorei (Purge Directive Order to the Jesuits), marking the first formal restriction on Christian propagation."
+    },
+    {
+        "year": "1597",
+        "title": "The 26 Martyrs of Japan",
+        "description": "Six Franciscan friars, three Japanese Jesuits, and seventeen Japanese laymen are crucified at Nishizaka Hill in Nagasaki."
+    },
+    {
+        "year": "1614",
+        "title": "Tokugawa Ieyasu's Expulsion Edict",
+        "description": "A comprehensive ban on Christianity is issued, ordering all missionaries to leave and all Japanese Christians to renounce their faith."
+    },
+    {
+        "year": "1637",
+        "title": "Shimabara Rebellion",
+        "description": "An uprising largely involving Catholic peasants erupts in the Shimabara domain, led by Amakusa Shiro, ultimately crushed at Hara Castle in 1638."
+    },
+    {
+        "year": "1639",
+        "title": "Sakoku Edict",
+        "description": "The Tokugawa Shogunate finalizes its isolationist policy, prohibiting Portuguese ships from entering Japan and driving the Kirishitan community firmly underground."
+    }
+]

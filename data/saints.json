@@ -1,0 +1,88 @@
+[
+    {
+        "id": "st_01",
+        "name": {
+            "romaji": "Saint Francis Xavier",
+            "kanji": "聖フランシスコ・ザビエル"
+        },
+        "role": "Missionary Priest",
+        "order": "Jesuit",
+        "birth_death": "1506-1552",
+        "date_of_martyrdom": null,
+        "location_id": "loc_01",
+        "associated_miracles": [
+            "Incorruptible body",
+            "Gift of tongues in missionary preaching",
+            "Miraculous healings documented in Kagoshima and Yamaguchi"
+        ],
+        "bio": "Francis Xavier, a co-founder of the Society of Jesus, arrived in Kagoshima in 1549, definitively introducing Christianity to Japan. He faced immense linguistic and cultural barriers, yet successfully converted hundreds across Kagoshima, Hirado, and Yamaguchi before departing for India in 1551. His pioneering methods of cultural accommodation laid the structural foundation for the Kirishitan century."
+    },
+    {
+        "id": "st_02",
+        "name": {
+            "romaji": "Saint Paul Miki",
+            "kanji": "聖パウロ三木"
+        },
+        "role": "Jesuit Scholastic",
+        "order": "Jesuit",
+        "birth_death": "1562-1597",
+        "date_of_martyrdom": "1597-02-05",
+        "location_id": "loc_02",
+        "associated_miracles": [
+            "Continued preaching from the cross without wavering, his voice carrying far beyond normal human capacity",
+            "Veneration as a protomartyr brought numerous spontaneous healings across Japanese Christian communities"
+        ],
+        "bio": "Born into a prominent military family, Paul Miki joined the Jesuits in 1580 and became a renowned preacher known for his eloquence in theological debates against Buddhist monks. He was one of the 26 Martyrs of Japan, crucified at Nishizaka Hill upon the orders of Toyotomi Hideyoshi. Even as he hung on the cross, he forgave his executioners and powerfully preached the Gospel to the gathered crowds."
+    },
+    {
+        "id": "st_03",
+        "name": {
+            "romaji": "Saint Peter Baptist",
+            "kanji": "聖ペトロ・バプチスタ"
+        },
+        "role": "Franciscan Superior",
+        "order": "Franciscan",
+        "birth_death": "1542-1597",
+        "date_of_martyrdom": "1597-02-05",
+        "location_id": "loc_02",
+        "associated_miracles": [
+            "Cured a leper through prayer and anointing of hands",
+            "His blood was documented to remain liquid long after his death"
+        ],
+        "bio": "A Spanish Franciscan friar serving as an ambassador of the King of Spain to Toyotomi Hideyoshi. He established hospitals and leper colonies in Kyoto and Osaka. His overt diplomatic and charitable activities, however, roused Hideyoshi's suspicions, eventually leading to his arrest. He led the six Franciscan friars included among the 26 Martyrs of Japan."
+    },
+    {
+        "id": "st_04",
+        "name": {
+            "romaji": "Amakusa Shiro Tokisada",
+            "kanji": "天草四郎時貞"
+        },
+        "role": "Rebel Commander & Spiritual Leader",
+        "order": "Local",
+        "birth_death": "1621-1638",
+        "date_of_martyrdom": "1638-04-12",
+        "location_id": "loc_04",
+        "associated_miracles": [
+            "Legends claim a dove descended upon his hand",
+            "Walking on water during the siege",
+            "Calling forth a flock of birds during battle to disorient the Tokugawa forces"
+        ],
+        "bio": "A charismatic teenage leader of the Shimabara Rebellion against the oppressive taxation and violent anti-Christian persecution of the Tokugawa shogunate. Born to a former Kirishitan samurai family, Shiro was hailed as the 'Fourth Child of Heaven' prophesied by St. Francis Xavier. He led roughly 37,000 peasants and ronin in a defiant final stand at Hara Castle before being utterly defeated."
+    },
+    {
+        "id": "st_05",
+        "name": {
+            "romaji": "Blessed Julian Nakaura",
+            "kanji": "福者中浦ジュリアン"
+        },
+        "role": "Priest and Diplomat",
+        "order": "Jesuit",
+        "birth_death": "1568-1633",
+        "date_of_martyrdom": "1633-10-21",
+        "location_id": "loc_02",
+        "associated_miracles": [
+            "His unwavering endurance during the torture of 'ana-tsurushi' (the pit) served as a profound witness, spurring future secret conversions"
+        ],
+        "bio": "Julian was one of the four Japanese youths chosen for the historic Tensho Embassy, traveling to Europe to meet Pope Gregory XIII in 1585, gaining massive international acclaim. After returning to Japan, he was ordained a priest in 1608. During the intense Tokugawa persecutions, he worked underground for years before his capture. He was deeply tortured in the pit alongside Christovao Ferreira, declaring his lasting faith to his dying breath."
+    }
+]

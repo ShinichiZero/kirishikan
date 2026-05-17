@@ -1,0 +1,37 @@
+[
+    {
+        "id": "loc_01",
+        "name": "Kagoshima",
+        "prefecture": "Kagoshima Prefecture",
+        "coordinates": {"lat": 31.5969, "lng": 130.5571},
+        "significance": "The landing site of Francis Xavier in 1549, marking the introduction of Christianity to Japan."
+    },
+    {
+        "id": "loc_02",
+        "name": "Nishizaka Hill",
+        "prefecture": "Nagasaki Prefecture",
+        "coordinates": {"lat": 32.7538, "lng": 129.8715},
+        "significance": "The execution site of the 26 Martyrs of Japan in 1597, and many subsequent martyrdoms."
+    },
+    {
+        "id": "loc_03",
+        "name": "Kyoto (Miyako)",
+        "prefecture": "Kyoto Prefecture",
+        "coordinates": {"lat": 35.0116, "lng": 135.7681},
+        "significance": "The imperial capital where missionaries established early churches and engaged in high-level diplomacy."
+    },
+    {
+        "id": "loc_04",
+        "name": "Hara Castle (Shimabara)",
+        "prefecture": "Nagasaki Prefecture",
+        "coordinates": {"lat": 32.6322, "lng": 130.2525},
+        "significance": "The final stronghold of the Christian rebels during the Shimabara Rebellion (1637-1638)."
+    },
+    {
+        "id": "loc_05",
+        "name": "Hirado",
+        "prefecture": "Nagasaki Prefecture",
+        "coordinates": {"lat": 33.3667, "lng": 129.5500},
+        "significance": "An early trading port and crucial hub for Jesuit and later Franciscan missionary activities."
+    }
+]
